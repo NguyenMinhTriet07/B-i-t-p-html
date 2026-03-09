@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <title> Page Title </title>
+    <meta charset="UTF-8">
+  </head>
+  <body>
+    <h1> Thông tin sinh viên </h1>
+    <p> Nguyễn Minh Triết </p>
+    <p> 110125190</p>
+    <p> DA25TTA </p>
+    <p> 0364023302 </p>
+  </body>
+</html>
